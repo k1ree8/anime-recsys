@@ -1,0 +1,12 @@
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+implicit==0.7.3
+catboost==1.2.10
+fastapi==0.136.3
+uvicorn==0.48.0
+pydantic==2.13.4
+aiogram==3.28.2
+aiohttp==3.13.5
+python-dotenv==1.2.2
+gdown==6.1.0
